@@ -12,6 +12,51 @@ export type HomeEntry = {
 
 export const homeEntries: HomeEntry[] = [
 {
+  "title": "Soul-Making and Thing-Power in Keats’s The Fall of Hyperion: A Dream",
+  "href": "/yazi/soul-making-and-thing-power-in-keatss-the-fall-of-hyperion-a-dream",
+  "author": "mahmut kıran",
+  "authorHref": "/yazar/mahmut-kiran",
+  "type": "yazı",
+  "className": "entry entry-b",
+  "multiline": true
+},
+{
+  "title": "versus nothing",
+  "href": "/siir/versus-nothing",
+  "author": "emrullah şekerci",
+  "authorHref": "/yazar/emrullah-sekerci",
+  "type": "şiir",
+  "className": "entry entry-a",
+  "multiline": false
+},
+{
+  "title": "karakovan",
+  "href": "/siir/karakovan",
+  "author": "zehra erkoç",
+  "authorHref": "/yazar/zehra-erkoc",
+  "type": "şiir",
+  "className": "entry entry-b",
+  "multiline": false
+},
+{
+  "title": "kanlı şövalye susadı biraz",
+  "href": "/siir/kanli-sovalye-susadi-biraz",
+  "author": "göksu köse",
+  "authorHref": "/yazar/goksu-kose",
+  "type": "şiir",
+  "className": "entry entry-a",
+  "multiline": true
+},
+{
+  "title": "ruby",
+  "href": "/yazi/ruby",
+  "author": "uygar",
+  "authorHref": "/yazar/uygar",
+  "type": "yazı",
+  "className": "entry entry-b",
+  "multiline": false
+},
+{
   "title": "un cancro che non ci appartiene",
   "href": "/siir/un-cancro-che-non-ci-appartiene",
   "author": "rachi demarchi",

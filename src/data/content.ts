@@ -22,6 +22,7 @@ export type PoemBodyBlock =
 
 export type Poem = {
   title: string;
+  titleItalic?: string;
   label?: string;
   titleHref?: string;
   authors: { name: string; href: string }[];
@@ -39,6 +40,353 @@ export type Poem = {
 };
 
 export const poems: Record<string, Poem> = {
+  "soul-making-and-thing-power-in-keatss-the-fall-of-hyperion-a-dream": {
+  "title": "Soul-Making and Thing-Power in Keats’s The Fall of Hyperion: A Dream",
+  "titleItalic": "The Fall of Hyperion: A Dream",
+  "label": "yazı",
+  "authors": [
+    {
+      "name": "mahmut kıran",
+      "href": "/yazar/mahmut-kiran"
+    }
+  ],
+  "body": [
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "In handling matters related to the subject, the modern mind had already meticulously started to fortify its autonomy. Towards the end of the 18th century, \"the autonomous subject\" was standing for the rational human—a ruling class. Various thinkers of the era incorporated, and designed and placed various representations of this autonomous subject in their creations. By design, this autonomy tends to place the subject beyond and above the great assembly of interaction and relationality of things, which are empirically and spatiotemporally located in the same and/or similar dimensions."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "If the subject is not liberated from the confinement of relationality and power of the surrounding reality, in other words, autonomous, it could be manipulated and/or could be enslaved. In his 1784 <em>Enlightenment </em>essay, Immanuel Kant encouraged: \"Sapere aude\" (Dare to know)! Because \"enlightenment is the human being’s emergence from his self-incurred minority. Minority is inability to make use of one’s own understanding without direction from another. This minority is self-<em>incurred</em> when its cause lies not in lack of understanding but in lack of resolution and courage to use it without direction from another . . . Have courage to make use of your <em>own</em> understanding! is thus the motto of enlightenment.\" In the paradigm of the enlightened subject, an entity built to comprehend and measure, this subject carried the highly complex processing of knowledge, reason, morality, and culture alongside physics, mathematics, and alchemy to name a few directly into the skull. Keys to unify each and every thing under the subject’s control were constantly claimed and theorised. Epistemology claimed over ontology. Compact administrative philosophies thrived out of this confined space. Through the control of the self and the space (and what populates it) via various epistemological tools, the absolute belief in the ability to determine actions and results only grew stronger."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Mainstream romanticism scholarship evaluates the relationship to the world via the lens of the beautiful and the sublime. In his 1757 work, <em>Philosophical Enquiry into the Origin of our </em> <em>Ideas of the Sublime and Beautiful</em>, Edmund Burke determines \"terror\" as the character of the reaction to the sublime. Be it astonishment or terror, distinct or together, in the sublime moment, \"the mind is so entirely filled with its object, that it cannot entertain any other\" (58). It is the terror of losing control to the things outside. It's an agitated reaction, shocked vis-a-vis affect roaming in the world. However, the solution is hidden in the sentence: it can only entertain itself. The subject overcomes the shock with its own mental powers. According to traditional readings of the Romantic sublime, the autonomous subject overcomes the terror with its own mental and intellectual capacities, eventually re-instutiting its sovereignty (Weiskel 23-4). Overwhelmed and lost the meaning, the autonomous mind counter-acts and thereby internalises what has boggled and destabilised it as a derivative of its own reason."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "If the subject remains sovereign and enclosed, nature, materials, and \"things\" are rendered passive. By internalisation it tames the vibrancy of the non-human. If sovereign, then ethical to the humanistic ethics project according to the Kantian prescription. Already distinguished and sovereign, there is nothing to stop it by realising the mind's infinite capacity over all that there is. On the other hand, though, the ethics of the non-human risks being disregarded. Through the cognitive <em>plastic surgeries</em> the subject performs, the objectified world is beautified, allowing terror to ultimately give way to joy. Consequently, autonomy becomes a reductive relationship with space and time, confined to the bounded spaces of individual subjectivity. It deflects confrontation with bare existence and builds a hierarchical and restrictive relationship with space, time, and an infinite number of relationships of bodies."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "While the enlightenment paradigm builds high, protected castles around the autonomous subject, John Keats's poetic ontology deliberately unmakes this subject to allow for a direct, porous encounter with the material world—a radical opposite of Kant and Burke's mature and enlightened subject. Neither equating natural grandeur with the expansion of the individual ego nor burking the external world and fit into the skull, Keats proposed another in his October 27, 1818 letter to Richard Woodhouse: \"As to the poetical Character itself . . . (that sort distinguished from the Wordsworthian, or egotistical Sublime) it is not itself—it has no self—It is everything and nothing—It has no character\" (184). Keats not only advocates that there is no self but provides an alternative too: the dissolution of the self to the world. The self here has no borders, has no sovereignty. It is malleable and a channel, a medium that the world melts into and simultaneously the world merges with the subject."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "This is a turn from processing the world with \"genius\" and being over it to attending to the world and everything that populates it. Here the subject is transformed into a body as capable of affecting and to be affected by other bodies. The \"affect\" is \"in the midst of things and relations and then in the complex assemblages that come to compose bodies and worlds simultaneously\" (Gregg and Seigworth 6). Keatsian mode of self being in the world, in other words, a form of confrontation with bare existence and unfiltered attendance, separates itself from the domain of the mainstream enlightenment thinking, and turns to things themselves. It prioritizes an affective, direct, and pure ontological contact, therefore relationality, and difference. In this context, Keats’s Negative Capability, the ability to remain in uncertainty and mystery without “irritable reaching after fact and reason” is going to open the way for deeper engagement and attentiveness to things in themselves and their affective capabilities stretching and piercing through time and space rather than forcing the mind to reach conclusions (Letter to George and Thomas Keats 48)."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Keats further explores this paradigm in his May 3, 1819 letter to his brother and sister-in-law, George and Georgiana Keats. Embedded in the world, Keats's pre-subjectified intelligence floats around, experimenting, to take part in the assemblages and form itself with this heterogenous experience. He calls this process \"soul-making,\" and it is continuously (trans-)forming in conjunction with feeling, sympathy, empathy, neurochemical processes as well as materiality that all act on each other processually and perpetually. As Keats himself explores, “the point at which Man may arrive is as far as the parallel state in inanimate nature, and no further” and spatial-temporal elements are “as native to the world as [to the] self” (255). It is an assembly and a passage of affect between intelligence, heart, and the world. Keats's thought is spatial and inter-relational, harboring within it a constitutive potentiality for the identity of each participant in this relationality. In this sense, it dissolves barriers and boundaries between object and subject, placing reality in an experimental, relational and dynamic, and open-ended landscape. It blends matter and concepts together."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "This spatiotemporal and inter-relational inquiry find its expression in <em>The Fall of </em> <em>Hyperion: A Dream,</em> which, itself a fragment and unfinished piece of poetry, refusing closure through its absolute openness. In this paper, I will lay out how the poem is an interzone absolute spiritual daring. The poet-speaker, in this daring venture, finds himself within an intensive, affective ecology, unfolding as an empirically accentuated material based experience. Simultaneously a dream and reality, immersive and different, the infectious force of objects/things within the poem leads to the destabilization of the autonomy and protectedness of the subject, serving a decreation."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "In this state, things and the individual merge into what Erin Manning terms a “body-worlding” in their 2009 book <em>Relationscapes</em> (13). The poet-speaker’s decreation starts the moment he consumes the “transparent juice” (1:42). Things and thing-like-subject begin to compose one another. This is not just a spiritual decision, readiness and openness on the speaker’s part, but a matter-based process. Here, I will turn to Jane Bennett and her 2010 book, <em>Vibrant Matter: A Political Ecology of Things</em>, which <em>thingifies</em> objects and invites them as stakeholders in force and action. Utilizing W.J.T. Mitchell’s distinction, we see that while “objects” are for the enlightened subjects, “things” are the <em>other</em>s of objects, when they exert their power with the uncanny accompanying the force. Therefore, these objects reveal themselves “never objectifiable.” This necessitates a “metaphysics of that never objectifiable depth” from which objects exert their force (qtd. in Bennett, 2). As Bennett notes, the capacity of these bodies is not restricted to a passive 'intractability' but includes the ability to \"produce effects\" (5). This shift forms the basis and action field for Simone Weil’s founding “decreation” definition, where “extreme affliction” destroys the “I” from the outside (<em>Gravity and Grace </em>26) along with Anne Carson’s definition: “decreation is an undoing of the creature in us—that creature enclosed in self and defined by self\" (<em>Decreation </em>179). When “full draught” (1:46) and “swoon” (1:55) press hard and heavy on the poet-speaker, the “enclosed” subject is torn apart by the material and matter’s power allowing the poet-speaker to reach Moneta, who incorporates the eternal. By analyzing the capabilities of matter and the mechanics of body-worlding in <em>The Fall, </em> I will demonstrate how this decreation functions as a transformative integration into the vibrant ecology."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "The primary catalyst for the decretation process embedded in materiality originates with the dissolution of perception and the failure of image. The speaker is in a niche ecology where there is a gathering of “trees of every clime” (1:19), to which an adaptation will occur, and the speaker will begin to recompose into a literal ontological multiplicity (Manning 13). To name a few, the members of this niche ecology consist of \"trellis vines, and bells, and larger blooms\" (1:26) along with a \"feast of summer fruits” (1:29). This heterogeneous ensemble draws attention to the diversity and materiality of bodies residing within the space and foregrounds the spectrum for quantity and quality. Yet, \"nearer seen, seem’d refuse of a meal,\" and the initial image is revealed to be empty shells (1:30-32). Contrary to a feast, “grape stalks but half bare, and remnants more,” the fruits refuse to provide metabolic nourishment (1:33). This demonstrates the failure of image and semiotics, hence displacing epistemology and urging attentiveness to the ontology of things, in other words, to the matter, to <em>thingsness</em> itself. Thingness is a fountain of “preaccelerated intensive affective flows,” and Manning calls preacceleration “a movement of the not-yet that composes the more-than-one” (13). I take the more-than-one as constituting what is buried underneath and comes out in heterogeneous nexuses. Action and potentiality-inherent and moving from body to body as affect in and through assemblies is where I will fathom. Notably, thingness marks “the moment of independence possessed by things” and therefore is qualitatively different from an object, “since things do in fact affect other bodies,” through their ability to produce effects (Bennett 3). The refusal of nourishment allows us to grasp that they are not confined to passivity and hints at subterranean activities and their incalculability beforehand. Wonders are always in the making. Here is a different vital materiality in place."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Evaluated within this perspective, the speaker’s intoxication after ingestion and the following bodily illness are not a failure of will but a chance for a reconsideration of movements and the vibrancy of seemingly inert matter. Little by little, as the subject’s autonomy loosens, the space itself transforms too. The \"arbour with a drooping roof\" (1:25) highlights the invertedness of this environment; it is turned inside out, drawing attention to an exteriority within: the subterranean activities. To unthink established dichotomies—object/subject, passive/active, dead/alive—and to spot the moment the actual emerges, I turn to <em>preaccelerations</em>: the flow between the virtual and the actual that will compose the not-yet (Manning 18). The interval. The cracks and gaps that the virtual is born to the actual, which Manning calls “a future-past that is prolonged at the interface of the becoming-actual of the virtual” (18). It is preaccelerated, and it is relational. Relationality in the sense that from interiority to exterioty and traversing from one body to another: movement is intrinsic to the world; there is never a beginning or end. Relational movement creates the world. We take part in its creation as we move (Manning, 13)."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "As the speaker moves (closer), the actuality forms. It is being created in each relational interaction: being-in-itself morphs into actuality. As Keats explains in his October 27, 1818 letter to Richard Woodhouse, a poet is \"continually in for and filling some other body\" (184). It is a form of subjectivity capable of submitting to the possibilities-exertible of other bodies and of transformation; a process effectively constituting a moving decreated subjectivity. It is a decreation in the sense that it dissolves the boundaries between subject and object, and merges categorical differences arising from respective epistemologies, thereby replacing epistemology by qualifying <em>being</em> with a capacity for attentiveness and submission to the power of ontological possibility and multiplicity. On a metanarrative note, as the poet Keats liquidifies what is in his skull onto paper, the poet-speaker’s experience liquidifies too. It is all a matter of moving from one body to another, from one actuality to another, powered by the virtual lying beneath the surface. This illustrates a decreated subjectivity that resides in humility and fully attentive to the possibilities of surrounding things. Ultimately, it is a dislocalization of power dispersed across many bodies. Manning notes, “Like prehensions, actual entities are multiple, operating on a nexus. Each series . . . is composed of a nexus of differentiated prehensions recomposed into actual occasions” (20). That “movement is one with the world . . . [it is] body-worlding” grounds the openness to actively participate in the creation of the actual within a nexus of relationality (13)."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Here, while hollowed out, objects residing in passivity are things-with-power. They are not objects but things. Though they are revealed to be dead and consumed, they had already lured the speaker with \"floral censers swinging light in air\" (1:27). Sensory qualities flow: visual (they “made a screen,” 1:22); olfactory (“by the touch of scent” 1:23-24, “florals censers swinging light in air” 1:26-27); gustatory (triggering appetite and thirst, and being “delicious” 1:40). This not only proves they are vital enough to trigger bodily sensors and mental processes (the virtual from the subject’s perspective), but also capable enough to force a confrontation with the material realities of the human body and the capacities and limits of subjectivity (the actual), considered from a perspective that what their affect leads to."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Regarding their neurochemical and bodily effects, these things do, in fact, enhance or lower the power of the speaker’s body. They are dead yet lively; dead yet affective. The “failing” image of fruits with empty shells left and the absence of metabolic nourishment will parallel the emptying of the subject's identity, and, with an contra movement, lead to spiritual nourishment. The image fails precisely because the matter itself is lively and the world is always in the making. Materiality possesses an intrinsic power (Manning 3). As the distance between object and subject shrinks, the shared materiality of things elevates (Manning 13). This is the ground for the surrender of the speaker’s epistemological and sovereign subjectivity boundaries."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Perception kick-starts a humble curiosity-pull that grounds this movement. And the matter is so affective that no other thing \"could so have rapt unwilling life away\" (1:51). On the one hand, materiality issues a command. As one of many possibilities, it commands the dissolution of a life structured and aggregated so far. This is the destruction of the enclosed“I,” defined by its self-ness, through extreme affliction and from outside. Furthermore, this is where the distinction between an object and a thing lies. Thingsness has the power and “the curious ability . . . to animate, to act, to produce effects dramatic and subtle, theorizes Bennett (6). Subtlety is born from the fact that their effects are not calculable beforehand. On the other hand, I read the adjective \"unwilling\" as qualifying a \"life\" form that has ceased to be dominating or hidden behind fortresses. The movement that the speaker attempts towards the scene, the arrangement, is afforded by “an openness toward moving, a movement moving” (Manning 14), which is also the operational principle of the decreation process of <em>The Fall</em>."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Observed and affectively experienced within the spatio-temporal configurations of an assemblage, this variety highlights ontological difference. Its very existence and operation, functioning much like an affective circuit board, facilitates a deeper attentiveness to things, revealing how negative capability operates practically and materially. Among other things, it forms a deep-seated unity with the sensual. Keats stretches this attentiveness to the point where subject and object blend into each other when the poet-speaker \"fathoms the space everyway,\" still in awe, after recovering from the first hit (1:83). To \"fathom\" means to embrace, envelop, or get to the bottom of things. It constitutes a deep contact that replaces the operation of vision, which always requires distance and issues a separation between the observer and the observed. Relationally and experientially, it dissolves the barriers between subject and object, destabilising the stable subject into a recomposing body entangled in and with assemblages."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Furthermore, etymologically, \"fathom\" also relates to being six feet under, being inside, and filling up a space. Or we can simply match it with becoming. By evoking death and the act of entering the grave, this word choice constructs the semantic architecture for the subject's near-fatal collapse following the neurochemical intoxication. The deliberate use of 'fathom' underscores the dissolution of those rigid paradigms that isolate the subject from the spatiotemporal ensembles and elevate it to a commanding, sovereign position<strong>.</strong> Consequently, when the poet-speaker awakes from this near-death experience, this diction makes it possible to conceptualise a “complete fusion of environment, object, [and subject]” as Umberto Boccioni asserts. (qtd. in Manning, 49). The sovereign, enlightened ego must be troubled and unmade so the affective, porous soul can emerge. The poet(-speaker) as the unpoetical of all, always at the threshold, traverses from body to body, habit being so strong (Keats, 184). Ultimately, the space and time that situate these bodies are not merely entered; instead, they are simultaneously co-created through these assemblages of affective bodies (Manning 17)."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Ultimately, the speaker’s decreation consists of highly active states governed by the fluid dynamics of affect. As the poem declares, “that full draught is parent of my theme” (1:46), the “domineering potion” (1:54) acts as a vibrant matter that overpowers human will, a stream of radical transformation. When the speaker succumbs to the “cloudy swoon,” the loss of consciousness creates an epistemological gap to be filled by ontological affective floods. Behaving as gaseous fluids, the cloudy swoon rushes in to totally envelop and fill the voids left by the retreating ego caused by affliction. Operating much like fluids, affect fills the space emptied, leaving no surface untouched. This extreme, invasive materialisation aligns with Keats’s conviction in April 28, 1819 Letter that a “world of Pains and troubles is [necessary] to school an Intelligence and make it a soul,”<strong> t</strong>hereby foregrounding the scale and trans-formative role of suffering (254). The domineering fluid forces a visceral attentiveness to the mortal and material world. For a materially induced decreation process, the modal experience of ingesting the fruits and the subsequent swoon, a near-death intoxication, catalyses dissolution. It is precisely through this painful, totalizing immersion that the recomposing body gains radically altered perceptions and access to radical affective possibilities."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Seemingly inert and dead matter introduces a complete alterity to space and time. This ingestion has initiated a weighty blossoming in internal capacities, radically emptying the ego through a bodily and neurochemical intoxication. Beneath the reflective surfaces that the perceptions detect, affect resides with potential spiritual awakenings. Though dead yet vital, matter enables the speaker-poet's switch to an eternal state, loosened off and stretched to infinites, and will further capacitate to experience absolute affective environments."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Nurtured with the fruits and a transparent juice for soul-making, the poet-speaker wakes up in an uninhabited, oppressively thick and dense environment, “ending in mist” on all fronts and fertile to infinity (1:84). Breadth, depth and width are suddenly and incessantly stretched towards it. So is height: \"an old sanctuary with roof august / Builded so high, it seem'd that filmed clouds / Might spread beneath, as o'er the stars of heaven\" (1:62-64). Boundaries, partitions, worldly definitions and limits are entirely cancelled out by the ontology of the matter. Thus, epistemology flattens, replaced by a radically altered constellation afforded by the moment, exerted by things. Just as physically stretching a surface widens it and reveals details, the spatial expansion bears chances for substantial comprehension lying beneath. In addition, time is not chronological and therefore inconceivable. It is indeed stretched into eternity. \"So old the place was, I remember'd none / The like upon the earth\" (1:65-66). Matter removes itself from epistemological “hows.” The oppressive limitations exerted by time and space, that is, decay and wear, are no longer operational. While the world the speaker left behind remains governed by decay and a measured, epistemologically constructed sense of existence, in this new plane, being confined by time and space is a notion that belongs to the \"faulture of decrepit things\" (1:70). Here, things are functions of the eternal and infinite."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "There must be something that stops these things from decay and dying a death, perhaps they \"had been of dyed asbestos wove / or in that place the moth could not corrupt\", yet still \"in some, distinct [way] ran imageries from a sombre loom\" (1:74-77). Here is not-quite-human and addling—a state differing at the ontological level. It is almost uncanny as there is this unknowable side to things, resisting dissolution into human knowledge. They are resistant, and which Hent De Vries defines as \"that which tends to loosen its ties to existing contexts\" (qtd. in Bennett 3), and Bennet supports this by providing the etymology of the word \"ab (off) + solver (to loosen). The absolute is that which is loosened off and on the loose\" (3). They not only resist decay and wear but also extend this attitude and detach from the contexts that humans place them. Notice how convenient to think of \"robes, golden tongs, censer, chafing dish, / girdles, and chains, and holy jewelries\" as ritual items, in which context they wear imported epistemological meanings on them. Yet, as already noted before, extending beyond time and space, they are free from all relevant associative and connotative webs. They now stand apart and are no longer objects of culture and knowledge. They don't represent. As Bennet notes, they are \"no-thing,\" \"nothing but the force or effectivity of detachment, that is.\" Powered by the great Spinozan dictum: \"Each thing [res], as far as it can by its own power. strives [conatur] to persevere in its own being” (qtd. in Bennet 2). In other words, any thing will always secure the same force that it came into being with. Since they have detached, loosened themselves off, they are beyond the limits of intelligibility, epistemology. They speak from the subterranean realms-beyond, and they act on the subterranean. That’s the same force that may or may not have transformed into the force that they are radiating now. The dawn of sensibility crystallises to revive truths beyond the human efforts to fix meaning, which might reduce being into epistemology."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "The materials within the temple embody permanence. The “eternal domed monument” embodies the stasis of the passage of time. Monuments halt the passage of time through deep-seated anchors to the memory and consciousness. Eventually, minimising the wear and forgetfulness coming with temporal progression. They re-collect memories to the lived present. The mythic past, the fall and the great suffering of the Titans are not left <em>behind</em>. Rather, they are immediate, immanent to the material, and intensive. This suspension, further underscored by the word “eternal” and the pun of “domed” (doomed), draws attention to the searing power of pain, suffering, and memory in soul-making. As Keats theorises in April 28, 1819 letter, the “intelligence” and the “human heart” must be acted upon by the “world or elemental space” to forge an identity/soul (256). Through affective intensity exerted by the very ontology of things, the vibrant matter of the temple incorporates this “elemental space”, forcing a transformation from “intelligence” to a “soul.” Later, “the pain alone; the joy alone; distinct,” asserts Moneta, confirming the invasive force of these affective states against the dilution of transformative experience with avoidant dreams or intelligence (1:174). The elemental space and things themselves constitute the medium for affective forces and transformations. Vitality and affect intrinsic to things awaken the soul to the eternal affectivity of suffering. As in the same letter, Keats asserts \"the heart must feel and suffer in a thousand diverse ways\" to form a soul, and these extreme afflictions are the subject’s decreation (256)— “a shadow of reality to come” (42). As Adam, “he awoke and found it truth” (42)!"
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "All in all, <em>The Fall</em> is not an unfinished account of a dream. Instead, it is a piece of poetry that destroys the conceptualizations of the Enlightenment and mainstream romanticism scholarship, which Keats himself labels as “egotistical sublime.” The poem is an interzone of absolute spiritual daring and a decreation landscape. The decreation process is not a spiritual choice on its own but a process furthered by the necessities of the matter and neurochemistry, the assemblage of which constituted the “body-worlding.” Through thing-power and their recalcitrance, the “other” side of matter, the supposedly enclosed and autonomous subject of the Enlightenment or, on the opposite side, Keats’s humble and attentive subject has become more than itself towards the always not-yet. While Kantian or Weiskelian understanding of the world internalized and pacified the terror of things and happenings through plastic surgeries to the world, by way of which non-human ethics risk and is swept under the rug. Keats’s soul-making process, on the contrary, rejects this and places the subjects in pure relationality and opens the way for impersonal life. <em>The Fall Hyperion: A Dream</em> makes it clear that soul-making does not occur through the conquest of the externality within the powers of the individual genius. It rather actualizes through the surrender of the castles and the infinite interaction of materiality. The subject becomes nothing and the varying assemblages become everything."
+      ]
+    },
+    {
+      "kind": "stanza",
+      "text": "Works Cited",
+      "bold": true
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Bennett, Jane. <em>Vibrant Matter: A political Ecology of Things. </em>Duke University Press, 2010, pp. 1-38."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Burke, Edmund. <em>A Philosophical Enquiry into the Origin of our Ideas Of the Sublime and </em> <em>Beautiful. </em>The University of North Carolina at Chapel Hill website, 27 March 2026, viscomi.sites.oasis.unc.edu/viscomi/coursepack/burke/Burke-Enquiry_2.pdf"
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Carson, Anne. <em>Decreation: Poetry, Essays, Opera</em>. Vintage Canada, 2005."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Gregg, Melissa and Gregory J. Seighworth. <em>The Affect Theory Reader.</em> Duke University Press. 2010, pp. 1-25."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Kant, Immanuel. “An Answer to the Question: What is Enlightenment?” Translated and edited by Mary J. Gregor, Cambridge University Press, 1996. www.marxists.org/reference/subject/ethics/kant/enlightenment.html"
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Keats, John. <em>Letters of John Keats to His Family and Friends.</em> edited by Sidney Colvin, Macmillan and Co., 1891."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "---. \"The Fall of Hyperion: A Dream.\""
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Manning, Erin. <em>Relationscapes: Movement, Art, Philosophy</em>. The MIT Press, 2009, pp., 13-32."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Weil, Simone. <em>Gravity and Grace</em>. Translated by Emma Crowford and Mario von der Ruhr, Routledge, 2003."
+      ]
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "Weiskel, Thomas. The Romantic Sublime: Studies in the Structure and Psychology of Transcendence. John Hopkins University Press, 2019."
+      ]
+    }
+  ]
+},
+  "versus-nothing": {
+  "title": "versus nothing",
+  "label": "şiir",
+  "authors": [
+    {
+      "name": "emrullah şekerci",
+      "href": "/yazar/emrullah-sekerci"
+    }
+  ],
+  "body": [
+    {
+      "kind": "stanza",
+      "text": "söylüyorum kendimde olanı"
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "safra kesik ve izleniyor sürüncemde",
+        "kuyruklu külhüne bir zatın prensibi",
+        "toprak üzre",
+        "<span style=\"display: inline-block; padding-left: min(5em, 18vw);\">aslıma böğrünce</span>"
+      ]
+    },
+    {
+      "kind": "stanza",
+      "text": "sonsuz iskelet özümde göğerken\nsuçu anladığımız yerde bahşediyoruz\nlayık olana araştırdığında bir hacmin\nsığmayacak düşüncesi"
+    },
+    {
+      "kind": "stanza",
+      "text": "belki böğrünce dilimiz ya çıkmaz beşik\nkalınca kere zevk anırtan ihtirasın bedeli\nbu muhteşem kasıklar kucak kucağa"
+    },
+    {
+      "kind": "stanza",
+      "text": "silinmez bedenler siper edilmiş\nzehrin çağ dolu imkanında seher\nve isimler birbiri ardı sıralanır da durur"
+    },
+    {
+      "kind": "stanza-html",
+      "htmlLines": [
+        "ergen çıplak kalır sünnet gövdesinde",
+        "şimdiden geriye",
+        "<span style=\"display: inline-block; padding-left: min(5em, 18vw);\">palazlanır daniskası</span>",
+        "<span style=\"display: inline-block; padding-left: min(5em, 18vw);\">bir asrın neredesin sorusu</span>",
+        "<span style=\"display: inline-block; padding-left: min(5em, 18vw);\">bizlere feda edilen</span>"
+      ]
+    },
+    {
+      "kind": "stanza",
+      "text": "aşktan çıkmaz denilen komik unsur\nve duvarın izinde bir rehin daha\nve dolanır da huzmesiyle\nparça parça"
+    }
+  ]
+},
+  "karakovan": {
+  "title": "karakovan",
+  "label": "şiir",
+  "authors": [
+    {
+      "name": "zehra erkoç",
+      "href": "/yazar/zehra-erkoc"
+    }
+  ],
+  "body": [
+    {
+      "kind": "stanza",
+      "text": "ancak seni severim ancak şartları koşarak taktı koluna kolunda on altından\nbilezik\nbekliyorum seni kapılar sonuna vurdukça vuruyor taşlar yuvarlıyor hızlandıkça\nnefesi\ndurmadan bana çarptı sonunda derilerimizin çıkıntıları kızarıp kızarıp çatladı\ndamarları genişliyor\nboynunu tutup\nsırtını yükseltiyor geriliyor elleriminaltında saç dipleri sakın sakınma beni öldürdüğünde\naz kaldı sakinlemesine dünyanın saklanıp sessizleşmesine\nhepsinden önce gitmemiz\nlazım\nparmaklarımızı ayırıp beklememiz topladığımız taşları ezmemiz"
+    },
+    {
+      "kind": "stanza",
+      "text": "midende\nbirikiyorlar\nbir\niki\nelimde üç\ndöndürdüm\nseni ağırlaştırıp\nkanıma karıştırdım\nkaç uykumdan\nburaya döndüm\ndişlerim yastığının altında"
+    }
+  ]
+},
+  "kanli-sovalye-susadi-biraz": {
+  "title": "kanlı şövalye susadı biraz",
+  "label": "şiir",
+  "authors": [
+    {
+      "name": "göksu köse",
+      "href": "/yazar/goksu-kose"
+    }
+  ],
+  "body": [
+    {
+      "kind": "stanza",
+      "text": "kanlı şövalye susadı biraz\nhanın tekinde durdu\nşerbetler getirdiler önüne\nkıvırcık saçları buram buram\ndöküldü tasın önüne\nya da hasımları anlayamadı güzelliğini\nbirkaç tas çorba\nuyku vakti\ndedi ve bu şiiri yazdı\nharabelerin altında tam sekiz gün beklemişti\nderken talim tüfeğinin sesi\nve özgürlük çığlığı\nderken çoluk çocuk\niki dönüm arazi, güzel değil ama içini yine de kıpır kıpır ettiren bir eş\nçocuğun kitap parası kıyafet parası\nkendisine emeklilik\nprefabrik neşeler\ngüzide ortaklıklar,\nkarıncalar var her yerde\nnasıl geçti anlamadık ama bunu bulduk york'taki kulübede yatağın yanındaki komidinde\nmaşrapalardan geçilmiyor evde\nbu ne hal\nturistlerin kıkırdamalarından\nseçemiyorum algıları"
+    }
+  ]
+},
+  "ruby": {
+  "title": "ruby",
+  "label": "yazı",
+  "authors": [
+    {
+      "name": "uygar",
+      "href": "/yazar/uygar"
+    }
+  ],
+  "body": [
+    {
+      "kind": "stanza",
+      "text": "There once was a man named Ruby who disliked and disliked and he disliked so much that he hated and the hate angered him. The hate that angered him made him so obviously sad that it angered him much more. The anger became uncontrollable then, the debt of the world dissatisfied him as it would not be paid. The dissatisfaction turned to hate again and again. The hate made him so obviously sad once more. Then the sadness had to turn. Ruby cracked. The cracks in the ruby were no longer bearable and it could no longer turn and it could no longer whisper. The cracks became Ruby and the ruby stole his soul. the cracks did try to turn, but the light faded because of them just as it had arrived for them. Ruby fought and screamed and the ruby cried and puked again. When the cracks deepened Ruby pumped the cracks with what he had and what it could find. But the light had escaped, faded. The ruby had to be it, all there was. The cracks were itself and the cracks were reborn with purpose yet they kept trying to turn."
+    },
+    {
+      "kind": "stanza",
+      "text": "And Ruby disliked. And he disliked so much that he hated. And the hate now had to turn, it would consume him. But the cracks could no longer. And the ruby pumped and kept pumping. When light became even slightly visible Ruby jumped to consume, to consume and be. Hate would have learn hunger and the ruby must learn stillness. And Ruby must let light pass for only by light passing can the turning stop and the cracks love."
+    },
+    {
+      "kind": "stanza",
+      "text": "Only by the light fading did he learn to let it pass."
+    },
+    {
+      "kind": "stanza",
+      "text": "And only by the cracks bathing in it did he know anger."
+    },
+    {
+      "kind": "stanza",
+      "text": "And only by the ruby turning will you know love"
+    },
+    {
+      "kind": "stanza",
+      "text": "And only by Love will you understand stillness."
+    },
+    {
+      "kind": "stanza",
+      "text": "The hate has to show to stay gentle"
+    },
+    {
+      "kind": "stanza",
+      "text": "The ruby must crack"
+    }
+  ]
+},
   "un-cancro-che-non-ci-appartiene": {
   "title": "un cancro che non ci appartiene",
   "label": "şiir",
