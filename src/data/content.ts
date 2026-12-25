@@ -40,6 +40,34 @@ export type Poem = {
 };
 
 export const poems: Record<string, Poem> = {
+  "victorialand": {
+    "title": "[[victorialand]]",
+    "label": "şiir",
+    "authors": [
+      {
+        "name": "göksu köse",
+        "href": "/yazar/goksu-kose"
+      }
+    ],
+    "body": [
+      {
+        "kind": "stanza",
+        "text": "takat kalmadı\ndoldur revolverları\nrahatsız etmeyin camdan bakıyorum\nçam ağaçları bile bitti\ninuitlerin hafızası güçlüdür\nunutmaz geceyi gündüzü aylarca\nbir tarafım bir tarafıma\ndenk düşmüyor biliyorum"
+      },
+      {
+        "kind": "stanza",
+        "text": "altı ay sonra gelecek sıradaki kargo\nhavaalanına inecek\niniş pistinde beyaz yumrular üşüşecek tepemizde\no zaman bana edilenin sekiz on mislini yaparım belki ben de.\ninuitler ölülerini gömmez can çekişirler"
+      },
+      {
+        "kind": "stanza",
+        "text": "bu üşümeyi atlatabilmen için\na~rtık biraz acıman lazım~\ndonuk mavilerin göbeğinde\nama biliyorsun o maviler silinir silinmez\ngökyüzünün yenileri gelecek\n~av köpeği ~\nhırçınlaşır\natılır üstüne\nsabaha kadar boğuşur can çekişiriz\nkanlı salyalar üstümüz başımız\naltı ay sonra güneş üstümüzü aydınlatırken\ngüneş bizzat izleyecek o manzarayı\nav köpeği de aslında alabildiğine sevimsiz ve vahşi\nve korkunç, nabzım durana kadar\nsalyalı ağzına dikeceğim gözlerimi\nölürken bile bir an bırakmayacağım"
+      },
+      {
+        "kind": "stanza",
+        "text": "o en buzlu ölümde acıman lazım,\nyapamıyorsun\ntüm rüzgarlar düşman, tüm kırıntılar bayat, tüm hayatlar vahşi, tüm kırıklar kıtır\ntüm yaralar açık\ntüm felaketler kurak\ntüm denizler soğuk ve ıssız"
+      }
+    ]
+  },
   "19122026-calintisiir": {
     "title": "19122026/ Çalıntışiir",
     "label": "şiir",
@@ -52,7 +80,11 @@ export const poems: Record<string, Poem> = {
     "body": [
       {
         "kind": "stanza",
-        "text": "(İÇERDEN BAKARKEN)\nFarrokhi smiled argutamente\nDory rolled his eyes, mh-mh\nthey never met, now they do\nno piano to sit on (bum)\nA girl older than us dragging four suitcases\n(bum) we don't want to discuss the\nsituation (bum) they lost everything\nboring sudoku for my doodie doodles (bum) new girl comes in\none eye/my heart goes out the other\n(bum) sulle infinite onde della pelle (bum, bum)\nyes we exist\nyes i touched you happily\nno we aren't on K\nno we aren't on anything\nAt least me for now\nno Ada I don't know about manifestations."
+        "text": "(İÇERDEN BAKARKEN)"
+      },
+      {
+        "kind": "stanza",
+        "text": "Farrokhi smiled argutamente\nDory rolled his eyes, mh-mh\nthey never met, now they do\nno piano to sit on (bum)\nA girl older than us dragging four suitcases\n(bum) we don't want to discuss the\nsituation (bum) they lost everything\nboring sudoku for my doodie doodles (bum) new girl comes in\none eye/my heart goes out the other\n(bum) sulle infinite onde della pelle (bum, bum)\nyes we exist\nyes i touched you happily\nno we aren't on K\nno we aren't on anything\nAt least me for now\nno Ada I don't know about manifestations."
       }
     ]
   },
