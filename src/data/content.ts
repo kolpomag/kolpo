@@ -40,6 +40,82 @@ export type Poem = {
 };
 
 export const poems: Record<string, Poem> = {
+  "19122026-calintisiir": {
+    "title": "19122026/ Çalıntışiir",
+    "label": "şiir",
+    "authors": [
+      {
+        "name": "göksel yaman",
+        "href": "/yazar/goksel-yaman"
+      }
+    ],
+    "body": [
+      {
+        "kind": "stanza",
+        "text": "(İÇERDEN BAKARKEN)\nFarrokhi smiled argutamente\nDory rolled his eyes, mh-mh\nthey never met, now they do\nno piano to sit on (bum)\nA girl older than us dragging four suitcases\n(bum) we don't want to discuss the\nsituation (bum) they lost everything\nboring sudoku for my doodie doodles (bum) new girl comes in\none eye/my heart goes out the other\n(bum) sulle infinite onde della pelle (bum, bum)\nyes we exist\nyes i touched you happily\nno we aren't on K\nno we aren't on anything\nAt least me for now\nno Ada I don't know about manifestations."
+      }
+    ]
+  },
+  "niyet": {
+    "title": "niyet",
+    "label": "şiir",
+    "authors": [
+      {
+        "name": "zehra erkoç",
+        "href": "/yazar/zehra-erkoc"
+      }
+    ],
+    "body": [
+      {
+        "kind": "stanza",
+        "text": "En uzağa gitmeğe taşlaşan kökleri sökmeğe seni bırakıp gömmeğe"
+      },
+      {
+        "kind": "stanza",
+        "text": "Kararım kesin beni keserler şehrin beş köşesine dizerler dilimi bir tespih"
+      },
+      {
+        "kind": "stanza",
+        "text": "Sıralıyorum."
+      },
+      {
+        "kind": "stanza",
+        "text": "Bozguncuların kırk attan ayakları bir canavarı hayal etmek istediğinde pencereden girerler açık duvarları bilirler soğukta kalıp büzüşenler gittikçe sertleşip kırıldılar"
+      },
+      {
+        "kind": "stanza",
+        "text": "Şimdi elimizde küçük kırıntıları kemikli lego parçaları bugün çocukların yarın yüzleri buruşturur kırıştırır tükürüğünü yoğunlaştırır bütün bunları yapıştırır bu yükselen kokuyu"
+      },
+      {
+        "kind": "stanza",
+        "text": "Ne yapacağım hiç bilmiyorum"
+      },
+      {
+        "kind": "stanza",
+        "text": "Ritmini kaybetme açılıp kapanacak boruları temizle akışı hızlandır habersiz gelenleri sıkıştır"
+      },
+      {
+        "kind": "stanza",
+        "text": "Yüzeyleniyorlardı diyebilirim fincan ağızlarında masaların uçlarında serçe parmağının tırnağında odaların köşelerinde tozlaşıp birikirler tortul kayaçların katmanları kazaklarını katlarken seni ağırlaştıranlardır. Silahları bu yüzden yaptık, kara saplılar, ateşten ve baruttan, suyun sürekli gücünden, yeryüzlerini büyütüp yürütenler size boynumu eğerim, elimdeki beni bir başkası yaptı"
+      },
+      {
+        "kind": "stanza",
+        "text": "Büküldüm, dörtlendim, omuzlarımı yere yaklaştırdım. Bana verdiğini unuttum. Tavizlerimden çakıla beni, de ki, çivilenmeyi hatırla seni seçilemeyenden seçtim karışıktan karıştırdım bulanıktan buldum"
+      },
+      {
+        "kind": "stanza",
+        "text": "Sana söz,"
+      },
+      {
+        "kind": "stanza",
+        "text": "Söz veriyorum."
+      },
+      {
+        "kind": "stanza",
+        "text": "Aradığımı bulmayacağım"
+      }
+    ]
+  },
   "soul-making-and-thing-power-in-keatss-the-fall-of-hyperion-a-dream": {
   "title": "Soul-Making and Thing-Power in Keats’s The Fall of Hyperion: A Dream",
   "titleItalic": "The Fall of Hyperion: A Dream",

@@ -11,6 +11,24 @@ export type HomeEntry = {
 };
 
 export const homeEntries: HomeEntry[] = [
+  {
+    "title": "19122026/ Çalıntışiir",
+    "href": "/siir/19122026-calintisiir",
+    "author": "göksel yaman",
+    "authorHref": "/yazar/goksel-yaman",
+    "type": "şiir",
+    "className": "entry entry-b",
+    "multiline": false
+  },
+  {
+    "title": "niyet",
+    "href": "/siir/niyet",
+    "author": "zehra erkoç",
+    "authorHref": "/yazar/zehra-erkoc",
+    "type": "şiir",
+    "className": "entry entry-a",
+    "multiline": false
+  },
 {
   "title": "Soul-Making and Thing-Power in Keats’s The Fall of Hyperion: A Dream",
   "href": "/yazi/soul-making-and-thing-power-in-keatss-the-fall-of-hyperion-a-dream",
