@@ -3,6 +3,7 @@
 import { useState } from "react";
 import SiteHeader from "@/components/SiteHeader";
 
+import WorkTitle from "@/components/WorkTitle";
 import { homeEntries as entries } from "@/data/home-entries";
 
 
@@ -85,21 +86,19 @@ export default function HomePage() {
           padding: 46px 36px 110px 36px;
           display: flex;
           flex-direction: column;
-          gap: 88px;
+          gap: 64px;
         }
 
         .entry h2 {
           margin: 0;
-          font-size: 92px;
-          line-height: 0.93;
           font-weight: 600;
           letter-spacing: -0.05em;
         }
 
         .entry-meta {
-          margin-top: 14px;
+          margin-top: 10px;
           margin-bottom: 0;
-          font-size: 20px;
+          font-size: 17px;
           line-height: 1.15;
           font-family: Arial, Helvetica, sans-serif;
           letter-spacing: -0.02em;
@@ -170,17 +169,6 @@ export default function HomePage() {
             margin-left: 0 !important;
           }
 
-          .entry h2 {
-            font-size: 56px;
-            line-height: 0.95;
-            letter-spacing: -0.05em;
-          }
-
-          .entry-meta {
-            font-size: 17px;
-            margin-top: 10px;
-          }
-
           .load-more-wrap {
             margin-top: 4px;
             margin-left: 0;
@@ -193,10 +181,6 @@ export default function HomePage() {
         }
 
         @media (max-width: 560px) {
-          .entry h2 {
-            font-size: 46px;
-          }
-
           .entry-meta {
             font-size: 16px;
           }
@@ -210,41 +194,36 @@ export default function HomePage() {
       <SiteHeader />
 
       <section className="home-shell">
-        {visibleEntries.map((entry) => (
-          <article key={entry.href} className={entry.className}>
-            <h2>
-              <a href={entry.href} className="title-link" style={titleLinkStyle}>
-                {entry.multiline ? (
-                  entry.title.includes(" ") ? (
+        {visibleEntries.map((entry) => {
+          const titleWords = entry.title.split(" ");
+          const half = Math.ceil(titleWords.length / 2);
+
+          return (
+            <article key={entry.href} className={entry.className}>
+              <h2 className="work-title">
+                <a href={entry.href} className="title-link" style={titleLinkStyle}>
+                  {entry.multiline && titleWords.length > 1 ? (
                     <>
-                      {entry.title
-                        .split(" ")
-                        .slice(0, Math.ceil(entry.title.split(" ").length / 2))
-                        .join(" ")}
-                      <br />
-                      {entry.title
-                        .split(" ")
-                        .slice(Math.ceil(entry.title.split(" ").length / 2))
-                        .join(" ")}
+                      <WorkTitle text={titleWords.slice(0, half).join(" ")} />{" "}
+                      <br className="title-break" />
+                      <WorkTitle text={titleWords.slice(half).join(" ")} />
                     </>
                   ) : (
-                    entry.title
-                  )
-                ) : (
-                  entry.title
-                )}
-              </a>
-            </h2>
+                    <WorkTitle text={entry.title} />
+                  )}
+                </a>
+              </h2>
 
-            <p className="entry-meta">
-              {renderAuthor(entry.author, entry.authorHref, authorLinkStyle)}
-              <span style={{ color: "#6f6b63" }}>
-                , {entry.type}
-                {entry.sourceAuthor ? ` - ${entry.sourceAuthor}` : ""}
-              </span>
-            </p>
-          </article>
-        ))}
+              <p className="entry-meta">
+                {renderAuthor(entry.author, entry.authorHref, authorLinkStyle)}
+                <span style={{ color: "#6f6b63" }}>
+                  , {entry.type}
+                  {entry.sourceAuthor ? ` - ${entry.sourceAuthor}` : ""}
+                </span>
+              </p>
+            </article>
+          );
+        })}
 
         {hasMore ? (
           <div className="load-more-wrap">

@@ -117,8 +117,6 @@ export default async function SiirPage({
         .poem-title {
           margin: 0;
           max-width: 980px;
-          font-size: 92px;
-          line-height: 0.93;
           font-weight: 600;
           letter-spacing: -0.05em;
         }
@@ -437,11 +435,6 @@ export default async function SiirPage({
             padding: 20px 20px 72px 20px;
           }
 
-          .poem-title {
-            font-size: 56px;
-            line-height: 0.96;
-          }
-
           .poem-meta {
             font-size: 17px;
             margin-top: 12px;
@@ -556,10 +549,6 @@ export default async function SiirPage({
         }
 
         @media (max-width: 560px) {
-          .poem-title {
-            font-size: 44px;
-          }
-
           .poem-meta {
             font-size: 16px;
           }
@@ -632,7 +621,7 @@ export default async function SiirPage({
         <div className="poem-topline">
           <div className="poem-label">{poem.label || "şiir"}</div>
 
-          <h1 className="poem-title">
+          <h1 className="poem-title work-title">
             {poem.title}
             {poem.titleHref ? (
               <a

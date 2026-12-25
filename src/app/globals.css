@@ -41,6 +41,19 @@ body {
   }
 }
 
+/* Eser başlıkları: ana sayfa, şiir ve yazı sayfaları.
+   Telefon boyutları yukarıdaki mobil kurallardan gelir. */
+@media (min-width: 769px) {
+  main:not(.visual-work-page) .work-title {
+    font-size: clamp(40px, 4vw, 58px);
+    line-height: 1.02;
+    letter-spacing: -0.04em;
+    text-wrap: balance;
+  }
+  .title-keep { white-space: nowrap; }
+  .title-break { display: none; }
+}
+
 /* Kolpo: dizin ve iletişim girişleri */
 .kolpo-index .kolpo-index-topline {
   display:flex; justify-content:space-between; align-items:baseline;

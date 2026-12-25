@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import SaveForLater from "@/components/SaveForLater";
 import SiteHeader from "@/components/SiteHeader";
+import WorkTitle from "@/components/WorkTitle";
 import TrackedAuthorLink from "@/components/TrackedAuthorLink";
 import TrackedRecommendationLink from "@/components/TrackedRecommendationLink";
 import { poems } from "@/data/content";
@@ -85,6 +86,8 @@ export default async function YaziPage({
           opacity: 0.6;
         }
 
+        .yazi-title { margin: 0; max-width: 980px; font-weight: 600; letter-spacing: -0.05em; }
+
         /* Sıkışma problemini çözen akışkan yapı */
         .yazi-content-wrapper {
           display: block;
@@ -125,9 +128,9 @@ export default async function YaziPage({
           {/* Ana sayfa yerine doğrudan Arşiv'e yönlendiren güncel link */}
           <Link href="/arsiv" className="category-link">yazı</Link>
           
-          <h1 style={{ margin: 0, maxWidth: "980px", fontSize: "92px", lineHeight: 0.93, fontWeight: 600, letterSpacing: "-0.05em" }}>{text.titleItalic && text.title.includes(text.titleItalic) ? (
-            <>{text.title.slice(0, text.title.indexOf(text.titleItalic))}<em>{text.titleItalic}</em>{text.title.slice(text.title.indexOf(text.titleItalic) + text.titleItalic.length)}</>
-          ) : text.title}</h1>
+          <h1 className="yazi-title work-title">{text.titleItalic && text.title.includes(text.titleItalic) ? (
+            <><WorkTitle text={text.title.slice(0, text.title.indexOf(text.titleItalic))} /><em>{text.titleItalic}</em>{text.title.slice(text.title.indexOf(text.titleItalic) + text.titleItalic.length)}</>
+          ) : <WorkTitle text={text.title} />}</h1>
           <p style={{ marginTop: "16px", marginBottom: 0, fontSize: "20px", lineHeight: 1.15, fontFamily: "Arial, Helvetica, sans-serif", letterSpacing: "-0.02em" }}>
             {text.authors.map((author, index) => (
               <span key={author.href}>
