@@ -1,7 +1,7 @@
 // kolpo. eser aracı
 //   node scripts/eser.mjs ekle <dosya.txt> [--yeni-yazar]   eseri siteye ekler
 //   node scripts/eser.mjs kontrol <adres> <slug...>         sayfadaki metni kayıtla karşılaştırır
-//   node scripts/eser.mjs yayinla "<commit mesajı>"         test eder, önizler, canlıya alır
+//   node scripts/eser.mjs yayinla "<commit mesajı>"         yerelde test eder, canlıya alır
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -253,12 +253,8 @@ async function yayinla(message) {
     run("git", ["commit", "-m", message, "-m", "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"]);
   }
   const sha = run("git", ["rev-parse", "HEAD"]);
-  run("git", ["push", "-u", "origin", branch]);
-  await waitFor("Önizleme", () =>
-    run("gh", ["api", `repos/${REPO}/commits/${sha}/status`, "--jq", `[.statuses[]|select(.context=="Vercel – ${PROJECT}")][0].state // "pending"`])
-  );
-  console.log("Vercel önizlemesi tamam.");
-
+  // Dal ayrıca gönderilmez: testler yerelde yapıldı, Vercel'de yalnızca canlı derleme çalışsın.
+  // Derleme orada başarısız olursa canlıda önceki sürüm kalır.
   run("git", ["push", "origin", "HEAD:main"]); // yalnızca ileri sarma; aksi halde reddedilir
   const environment = encodeURIComponent(`Production – ${PROJECT}`);
   await waitFor("Canlı yayın", () => {

@@ -41,7 +41,7 @@ Girdi: $ARGUMENTS ve mesajdaki metin, görsel ya da dosya. Birden çok eser olab
 4. **Ekle:** `node scripts/eser.mjs ekle <dosya>`. En son eklenen en üstte durur; birden çok eserde kullanıcının verdiği sıra yukarıdan aşağıya korunacaksa sondan başa ekle. Yazar gerçekten yeniyse `--yeni-yazar` kullan, yazım hatası olmadığından önce emin ol.
 5. **Yerelde kontrol et:** 3000'de site çalışmıyorsa başlat. `node scripts/eser.mjs kontrol http://localhost:3000 <slug...>`, sonra sayfaya masaüstü ve telefon genişliğinde bak.
 6. **Göster ve sor:** Yerel bağlantıyı, künyeyi, emin olamadığın yerleri yaz. Yayın için onay iste ve dur.
-7. **Onaydan sonra:** `node scripts/eser.mjs yayinla "<yazar> - <başlık> eklendi"` (3-4 dakika sürebilir). Test eder, commit eder, Vercel önizlemesini bekler, canlıya alır, canlı metni karşılaştırır. Hata verirse atlatma; nerede durduğunu bildir.
+7. **Onaydan sonra:** `node scripts/eser.mjs yayinla "<yazar> - <başlık> eklendi"` (1-3 dakika sürebilir). Yerelde test eder, commit eder, doğrudan canlıya alır, canlı metni karşılaştırır. Dalı GitHub'a ayrıca gönderme: gereksiz Vercel deployu açar. Birden çok eseri tek yayında topla. Hata verirse atlatma; nerede durduğunu bildir.
 
 ## Yayındaki eseri düzeltme
 
