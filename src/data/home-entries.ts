@@ -12,6 +12,15 @@ export type HomeEntry = {
 
 export const homeEntries: HomeEntry[] = [
   {
+    "title": "TANZİR-İ KOCA REİS FERRETTİ",
+    "href": "/yazi/tanzir-i-koca-reis-ferretti",
+    "author": "göksel yaman",
+    "authorHref": "/yazar/goksel-yaman",
+    "type": "yazı",
+    "className": "entry entry-b",
+    "multiline": false
+  },
+  {
     "title": "[[victorialand]]",
     "href": "/siir/victorialand",
     "author": "göksu köse",

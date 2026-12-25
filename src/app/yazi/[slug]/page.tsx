@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import SaveForLater from "@/components/SaveForLater";
 import SiteHeader from "@/components/SiteHeader";
 import WorkTitle from "@/components/WorkTitle";
+import TypesetWork from "@/components/TypesetWork";
 import TrackedAuthorLink from "@/components/TrackedAuthorLink";
 import TrackedRecommendationLink from "@/components/TrackedRecommendationLink";
 import { poems } from "@/data/content";
@@ -148,6 +149,11 @@ export default async function YaziPage({
               </span>
             ))}
           </p>
+          {text.originalAuthor ? (
+            <p style={{ marginTop: "8px", marginBottom: 0, fontSize: "16px", lineHeight: 1.3, fontFamily: "Arial, Helvetica, sans-serif", letterSpacing: "-0.01em", color: "#6f6b63" }}>
+              kaynak yazar: {text.originalAuthor}
+            </p>
+          ) : null}
           <SaveForLater href={currentPath} />
         </div>
 
@@ -255,6 +261,15 @@ export default async function YaziPage({
                     {block.htmlLines.map((line, i) => (
                       <p key={i} style={{ margin: 0 }} dangerouslySetInnerHTML={{ __html: line }} />
                     ))}
+                  </div>
+                );
+              }
+
+              if (block.kind === "typeset") {
+                return (
+                  // flow-root: eser, yandaki sütunun altına inmek yerine yanına sığar.
+                  <div key={index} style={{ display: "flow-root" }}>
+                    <TypesetWork viewBox={block.viewBox} lines={block.lines} label={text.title} />
                   </div>
                 );
               }

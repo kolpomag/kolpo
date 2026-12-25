@@ -162,6 +162,11 @@ export default function SiteSearch({
                       .textContent || ""
                 )
                 .join("\n");
+            case "typeset":
+              return block.lines
+                .filter((line) => line.style !== "noise")
+                .map((line) => line.text)
+                .join("\n");
             default:
               return "";
           }

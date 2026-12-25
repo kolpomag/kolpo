@@ -5,6 +5,7 @@ import ArtworkViewer from "@/components/ArtworkViewer";
 import ShareablePoem from "@/components/ShareablePoem";
 import SaveForLater from "@/components/SaveForLater";
 import SiteHeader from "@/components/SiteHeader";
+import TypesetWork from "@/components/TypesetWork";
 import TrackedAuthorLink from "@/components/TrackedAuthorLink";
 import TrackedRecommendationLink from "@/components/TrackedRecommendationLink";
 import { poems } from "@/data/content";
@@ -871,6 +872,10 @@ export default async function SiirPage({
                     ))}
                   </div>
                 );
+              }
+
+              if (block.kind === "typeset") {
+                return <TypesetWork key={index} viewBox={block.viewBox} lines={block.lines} label={poem.title} />;
               }
 
               if (block.kind === "stanza-last-line-italic") {

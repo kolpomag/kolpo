@@ -1,3 +1,12 @@
+// Yerleşimi eserin parçası olan işlerde tek satır; x ve y orijinal sayfadaki yeridir.
+export type TypesetLine = {
+  style: "heading" | "voice" | "verse" | "noise";
+  text: string;
+  x: number;
+  y: number;
+  width: number;
+};
+
 export type PoemBodyBlock =
   | {
       kind: "stanza";
@@ -15,6 +24,7 @@ export type PoemBodyBlock =
       height: number;
       maxWidth?: number;
     }
+  | { kind: "typeset"; viewBox: string; lines: TypesetLine[] }
   | { kind: "separator" }
   | { kind: "special-24101990" }
   | { kind: "special-buffalo-bill" }
@@ -26,6 +36,7 @@ export type Poem = {
   label?: string;
   titleHref?: string;
   authors: { name: string; href: string }[];
+  originalAuthor?: string;
   body: PoemBodyBlock[];
   more?: { title: string; href: string }[];
   image?: {
@@ -40,6 +51,61 @@ export type Poem = {
 };
 
 export const poems: Record<string, Poem> = {
+  "tanzir-i-koca-reis-ferretti": {
+    "title": "TANZİR-İ KOCA REİS FERRETTİ",
+    "label": "yazı",
+    "authors": [
+      {
+        "name": "göksel yaman",
+        "href": "/yazar/goksel-yaman"
+      }
+    ],
+    "originalAuthor": "giovanni lindo ferretti",
+    "body": [
+      {
+        "kind": "typeset",
+        "viewBox": "50 50 495 724",
+        "lines": [
+          {"style": "heading", "text": "TANZİR-İ KOCA REİS FERRETTİ", "x": 208.8, "y": 66.5, "width": 177.2},
+          {"style": "noise", "text": "senzamanekurtadeurtatdvinsadearindzamelemanatirddairtimatazKarsiliglkillezuGahadikisickmeleBske", "x": 57.1, "y": 95, "width": 480.8},
+          {"style": "voice", "text": "at elemana diyor ki:", "x": 162.3, "y": 121.5, "width": 158.3},
+          {"style": "noise", "text": "rnmidlmignatkamaulednirelmeleucutroyimemidlikimagodtilzihuiinimaanamelesslilmizlsthadd", "x": 82.6, "y": 151, "width": 429.8},
+          {"style": "verse", "text": "sırtıma aldım ya seni", "x": 162.3, "y": 163.5, "width": 166.2},
+          {"style": "verse", "text": "uğruna doğamı terk ettim ve", "x": 162.3, "y": 184.5, "width": 230.1},
+          {"style": "noise", "text": "kemtiBzinzemtiBadadiraikezinihelahinesmidiktrukeszisainesasysisinlesuzegesinezanurguelleaK", "x": 72.2, "y": 207, "width": 450.6},
+          {"style": "verse", "text": "varlığım", "x": 162.3, "y": 226.5, "width": 64.2},
+          {"style": "verse", "text": "ellerinde şimdi.", "x": 162.3, "y": 247.5, "width": 123.1},
+          {"style": "noise", "text": "inarvAiduiaiimigoimaednirelluuadetaididratkeleMdeedeulcuogoyidiahaDaskillroyidhelbenedu", "x": 80.8, "y": 263, "width": 433.4},
+          {"style": "verse", "text": "Daha uzun, daha hızlı, daha güçlü kıldım", "x": 162.3, "y": 289.5, "width": 326.1},
+          {"style": "verse", "text": "seni. Daha da güzelsin.", "x": 162.3, "y": 310.5, "width": 186.7},
+          {"style": "noise", "text": "adesednieinesnesnesiezinihleilizhoaekmtibrukginesniralnasiKninahaDnesisnuzAkisinlesugik", "x": 80.5, "y": 319, "width": 434.0},
+          {"style": "voice", "text": "eleman ata diyor ki:", "x": 162.3, "y": 352.5, "width": 158.3},
+          {"style": "noise", "text": "iulcugekiliroyimelsinhnisaDnesinismilsetinislezugkmkenuzumselsiimelsiahaDDniavAzikruKs", "x": 82.1, "y": 375, "width": 430.9},
+          {"style": "verse", "text": "Kurtardım ya seni", "x": 162.3, "y": 394.5, "width": 143.2},
+          {"style": "verse", "text": "Av olmaktan", "x": 162.3, "y": 415.5, "width": 100.4},
+          {"style": "verse", "text": "korkudan,", "x": 162.3, "y": 436.5, "width": 81.2},
+          {"style": "verse", "text": "Bitmek bilmez kaçışlardan.", "x": 162.3, "y": 457.5, "width": 217.8},
+          {"style": "verse", "text": "Yetiştirdim", "x": 162.3, "y": 478.5, "width": 85.9},
+          {"style": "noise", "text": "namaedmidenamitlucutoKgilisraKzatazmitriaddritanamelemezdniradreasnivdtratedatrukenamaznes", "x": 63.6, "y": 487, "width": 467.8},
+          {"style": "noise", "text": "ucultimanedimdeaman", "x": 315.7, "y": 515, "width": 107.3},
+          {"style": "verse", "text": "Karşılığında ise", "x": 162.3, "y": 520.5, "width": 124},
+          {"style": "verse", "text": "teslim ettim seni", "x": 162.3, "y": 541.5, "width": 134.1},
+          {"style": "verse", "text": "Kötücül huylarına insanların,", "x": 162.3, "y": 562.5, "width": 231.7},
+          {"style": "noise", "text": "dahzulmeavarligimmsenisveseniratrtimasenihaorildimguclgucluidiyargelemanvDahadikildimelui", "x": 74.0, "y": 571, "width": 447.0},
+          {"style": "verse", "text": "zulme", "x": 162.3, "y": 583.5, "width": 48.5},
+          {"style": "verse", "text": "savunmasız.", "x": 162.3, "y": 604.5, "width": 99.8},
+          {"style": "verse", "text": "Daha uzun, daha hızlı, daha güçlü kıldım", "x": 162.3, "y": 625.5, "width": 326.1},
+          {"style": "verse", "text": "seni. Daha da güzelsin.", "x": 162.3, "y": 646.5, "width": 186.7},
+          {"style": "noise", "text": "sKurkizAvainDDahaislemiislemuzunekimhguzelsiniteslimsinisenAvnDahasinhislemiyorlikeguclui", "x": 72.4, "y": 655, "width": 450.1},
+          {"style": "voice", "text": "Melek ikisine de diyor ki:", "x": 162.3, "y": 688.5, "width": 199.5},
+          {"style": "noise", "text": "kiguzelsinikAuzunsisenDahaninKainsanlarinsenigkurBitmekaohizliehinizeisensenienieindeseda", "x": 73.7, "y": 711, "width": 447.7},
+          {"style": "verse", "text": "Güzellik kurtarmaya yetmeyecek sizi ve", "x": 162.3, "y": 730.5, "width": 318},
+          {"style": "verse", "text": "zaman lehinize işlemiyor.", "x": 162.3, "y": 751.5, "width": 201.5},
+          {"style": "noise", "text": "udeneblehdiyorlliksaDahaidiyogucluedeedMelektardidahatedauuellerindeamiogamiiyaiudiAvrani", "x": 71.7, "y": 767, "width": 451.6}
+        ]
+      }
+    ]
+  },
   "victorialand": {
     "title": "[[victorialand]]",
     "label": "şiir",
