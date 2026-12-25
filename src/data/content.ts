@@ -57,7 +57,7 @@ export const poems: Record<string, Poem> = {
     ]
   },
   "niyet": {
-    "title": "niyet",
+    "title": "Niyet",
     "label": "şiir",
     "authors": [
       {

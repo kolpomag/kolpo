@@ -21,7 +21,7 @@ export const homeEntries: HomeEntry[] = [
     "multiline": false
   },
   {
-    "title": "niyet",
+    "title": "Niyet",
     "href": "/siir/niyet",
     "author": "zehra erkoç",
     "authorHref": "/yazar/zehra-erkoc",
