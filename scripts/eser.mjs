@@ -3,7 +3,8 @@
 //   node scripts/eser.mjs kontrol <adres> <slug...>         sayfadaki metni kayıtla karşılaştırır
 //   node scripts/eser.mjs yayinla "<commit mesajı>"         test eder, önizler, canlıya alır
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -24,11 +25,26 @@ const run = (command, args) =>
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 let loads = 0;
-async function load() {
+async function load(content = CONTENT, home = HOME) {
   const version = `?v=${Date.now()}-${loads++}`;
-  const { poems } = await import(`${CONTENT}${version}`);
-  const { homeEntries } = await import(`${HOME}${version}`);
+  const { poems } = await import(`${content}${version}`);
+  const { homeEntries } = await import(`${home}${version}`);
   return { poems, homeEntries };
+}
+
+// Yayındaki (origin/main) kayıtlar
+async function loadPublished() {
+  const folder = mkdtempSync(join(tmpdir(), "kolpo-"));
+  try {
+    const [content, home] = [CONTENT, HOME].map((file, index) => {
+      const copy = join(folder, `${index}.ts`);
+      writeFileSync(copy, run("git", ["show", `origin/main:${file.slice(ROOT.length).replace(/^\/+/, "")}`]));
+      return copy;
+    });
+    return await load(content, home);
+  } finally {
+    rmSync(folder, { recursive: true, force: true });
+  }
 }
 
 export function slugify(text) {
@@ -174,6 +190,7 @@ async function kontrol(base, slugs) {
     ]);
     const text = decode(page.text.replace(/<(script|style)[\s\S]*?<\/\1>/g, ""));
     if (page.status !== 200) problems.push(`${slug}: sayfa ${page.status}`);
+    if (entry.title !== poem.title) problems.push(`${slug}: ana sayfa başlığı farklı`);
     if (!text.includes(poem.title)) problems.push(`${slug}: başlık görünmüyor`);
     poem.body.forEach((block, index) => {
       if (block.kind === "stanza" && !text.includes(block.text)) problems.push(`${slug}: ${index + 1}. bölüm birebir görünmüyor`);
@@ -211,11 +228,17 @@ async function yayinla(message) {
   } catch {
     fail("GitHub'daki main ilerlemiş. Önce bu dala al.");
   }
-  const { poems } = await load();
-  const old = run("git", ["show", "origin/main:src/data/home-entries.ts"]);
-  const slugs = Object.keys(poems).filter((slug) => !old.includes(`/${slug}"`));
-  if (!slugs.length) fail("Yayınlanacak yeni eser yok.");
-  console.log(`Yayınlanacak: ${slugs.join(", ")}`);
+  const { poems, homeEntries } = await load();
+  const published = await loadPublished();
+  const removed = Object.keys(published.poems).filter((slug) => !Object.hasOwn(poems, slug));
+  if (removed.length) fail(`Bu araç eser silmez. Eksik olan: ${removed.join(", ")}`);
+  const snapshot = (data, slug) =>
+    JSON.stringify([data.poems[slug], data.homeEntries.find((item) => item.href.endsWith(`/${slug}`))]);
+  const slugs = Object.keys(poems).filter(
+    (slug) => !Object.hasOwn(published.poems, slug) || snapshot({ poems, homeEntries }, slug) !== snapshot(published, slug)
+  );
+  if (!slugs.length) fail("Yayınlanacak yeni ya da değişen eser yok.");
+  for (const slug of slugs) console.log(`${Object.hasOwn(published.poems, slug) ? "Düzeltilecek" : "Yayınlanacak"}: ${slug}`);
 
   try {
     run("npm", ["run", "lint"]);
